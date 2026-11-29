@@ -11,7 +11,7 @@ import { ProductService, PlasticGranule } from '../../services/product.service';
   styleUrls: ['./footer.component.css'],
 })
 export class FooterComponent implements OnInit {
-  emailAddress = 'info@divjipoly.com';
+  emailAddress = 'info@divjipoly.atmyshop.com';
   currentYear = new Date().getFullYear();
   products: PlasticGranule[] = [];
 
