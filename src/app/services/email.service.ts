@@ -30,7 +30,7 @@ export class EmailService {
       phone_number: data.phone,
       subject: data.subject,
       message: data.message,
-      to_email: 'info@divjipoly.com',
+      to_email: 'info@divjipoly.atmyshop.com',
       email: data.email,
     };
 
@@ -40,7 +40,7 @@ export class EmailService {
       phone_number: data.phone,
       subject: data.subject,
       message: data.message,
-      to_email: 'info@divjipoly.com',
+      to_email: 'info@divjipoly.atmyshop.com',
       email: data.email,
     };
 
